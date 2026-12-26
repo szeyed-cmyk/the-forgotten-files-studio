@@ -1,0 +1,46 @@
+channel:
+  name: "The Forgotten Files"
+  tagline: "History Has Secrets. We Uncover Them."
+  description: |
+    Deep dives into unsolved historical mysteries, lost places, maritime enigmas,
+    and forgotten stories from the past. Professional documentary storytelling.
+  language: en
+  target_audience:
+    - USA
+    - UK
+    - Canada
+    - International English-speaking viewers
+  niche:
+    - Historical mysteries
+    - Unsolved historical events
+    - Ancient civilizations
+    - Lost places
+    - Maritime mysteries
+    - Forgotten historical stories
+  upload_schedule: "Weekly"
+
+branding:
+  colors:
+    primary: "#1a1a1a"      # Near black
+    accent: "#c9a227"       # Antique gold
+    parchment: "#f4e8c1"    # Parchment
+    text: "#e8e8e8"
+  fonts:
+    title: "Cinzel"
+    body: "Libre Baskerville"
+  visual_style: "Cinematic documentary, dark historical atmosphere"
+  logo_path: "assets/images/logo.png"  # optional
+
+video_settings:
+  resolution: "1920x1080"
+  fps: 30
+  format: "mp4"
+  codec: "libx264"
+  audio_codec: "aac"
+  audio_bitrate: "192k"
+  video_bitrate: "8M"
+  aspect_ratio: "16:9"
+  background_music_volume: 0.15
+  narration_volume: 1.0
+  transition_duration: 0.5
+  default_image_duration: 5.0

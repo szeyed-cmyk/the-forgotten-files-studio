@@ -1,0 +1,16 @@
+sources:
+  - title: "Gibraltar Vice-Admiralty Court Records - Mary Celeste Salvage Case"
+    url: "https://www.archives.gov/ (search Gibraltar 1872-73)"
+    publication: "Official court records"
+    notes: "Primary source. Salvage hearing proceedings."
+    verified: false
+  - title: "The Story of the Mary Celeste by Charles Edey Fay"
+    url: ""
+    publication: "1942"
+    notes: "Well-regarded secondary source based on primary documents."
+    verified: false
+  - title: "Contemporary New York Times coverage"
+    url: ""
+    publication: "December 1872 - 1873"
+    notes: "Newspaper reports of the discovery."
+    verified: false

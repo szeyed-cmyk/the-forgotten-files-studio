@@ -1,0 +1,32 @@
+# Branding configuration for The Forgotten Files
+# Visual identity: Cinematic documentary, dark historical atmosphere
+# Black, antique gold, parchment
+
+colors:
+  background: "#0d0d0d"
+  primary: "#1a1a1a"
+  accent_gold: "#c9a227"
+  parchment: "#f5edd6"
+  text_primary: "#f0f0f0"
+  text_secondary: "#b0b0b0"
+  highlight: "#d4af37"
+
+typography:
+  title_font: "Cinzel"
+  subtitle_font: "Libre Baskerville"
+  body_font: "Source Serif Pro"
+  # Fallback system fonts if not installed
+  fallback: "serif"
+
+thumbnail:
+  width: 1280
+  height: 720
+  text_color: "#f5edd6"
+  accent_color: "#c9a227"
+  overlay_opacity: 0.4
+
+watermark:
+  enabled: true
+  text: "The Forgotten Files"
+  position: "bottom-right"
+  opacity: 0.6

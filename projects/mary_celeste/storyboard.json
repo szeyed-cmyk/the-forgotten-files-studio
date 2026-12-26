@@ -1,0 +1,56 @@
+{
+  "title": "The Mary Celeste: The Ghost Ship Mystery That Still Haunts History",
+  "project": "mary_celeste",
+  "target_duration_minutes": 9.0,
+  "scenes": [
+    {
+      "id": 1,
+      "chapter": "Opening",
+      "narration": "In December 1872, a British ship sailing the North Atlantic made a discovery that would haunt maritime history for the next century and a half.",
+      "visual_description": "Cinematic wide shot of a 19th-century brigantine sailing alone on a dark, misty Atlantic under heavy clouds. Antique gold color grade.",
+      "image_prompt": "Cinematic documentary still, 19th century American brigantine ship Mary Celeste sailing alone on dark misty Atlantic ocean, heavy clouds, dramatic lighting, antique gold and black color grade, photorealistic, 16:9, no text",
+      "duration": 8.0,
+      "notes": "Opening hook"
+    },
+    {
+      "id": 2,
+      "chapter": "Opening",
+      "narration": "The American brigantine Mary Celeste was found adrift, her sails partially set, her cargo intact, and every soul who had sailed aboard her… gone.",
+      "visual_description": "Close-up of empty deck, ropes swaying, no people. Dark atmospheric lighting.",
+      "image_prompt": "Empty wooden deck of a 19th century sailing ship, ropes hanging, no people, dark misty atmosphere, cinematic lighting, photorealistic, documentary style",
+      "duration": 7.0
+    },
+    {
+      "id": 3,
+      "chapter": "Discovery",
+      "narration": "On the fifth of December, 1872, the crew of the Dei Gratia spotted a vessel behaving strangely.",
+      "visual_description": "Two sailing ships approaching each other on the open ocean.",
+      "image_prompt": "Two 19th century sailing ships on the open Atlantic, one approaching the other, historical documentary style, dramatic sky, photorealistic",
+      "duration": 6.5
+    },
+    {
+      "id": 4,
+      "chapter": "Discovery",
+      "narration": "When they boarded her, they found the ship in good condition. The pumps were working. There was food and water for six months.",
+      "visual_description": "Interior of ship cabin and hold, barrels of cargo, empty but orderly.",
+      "image_prompt": "Interior of 19th century ship hold with wooden barrels of cargo, empty but intact, dim lantern light, cinematic documentary style, photorealistic",
+      "duration": 8.0
+    },
+    {
+      "id": 5,
+      "chapter": "The People",
+      "narration": "Captain Benjamin Spooner Briggs was an experienced and respected mariner. He had brought his wife Sarah and their two-year-old daughter Sophia on the voyage.",
+      "visual_description": "Period portrait style of a 19th century sea captain and family, or empty captain’s cabin with personal effects.",
+      "image_prompt": "19th century sea captain's cabin, personal effects on desk, empty chair, warm lantern light contrasting dark atmosphere, cinematic, photorealistic",
+      "duration": 9.0
+    },
+    {
+      "id": 6,
+      "chapter": "Closing",
+      "narration": "More than 150 years later, the Mary Celeste still sails through the pages of history as a ghost ship. The facts are clear. The explanations are not.",
+      "visual_description": "Ship fading into mist on the horizon. Title card style ending.",
+      "image_prompt": "19th century sailing ship fading into thick Atlantic mist on the horizon, dark cinematic atmosphere, antique gold highlights, photorealistic, no text",
+      "duration": 10.0
+    }
+  ]
+}
